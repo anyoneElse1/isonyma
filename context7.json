@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "isonyma",
+  "description": "Account farm and free trial abuse detection API for AI apps and SaaS. One server-side call at signup, credit grant and LLM call; links accounts by hashed email, network, card, bans and Prompt DNA (hashes of how accounts call the LLM). Shadow mode, fail-open, no SDK.",
+  "rules": [
+    "Follow https://api.isonyma.com/agent.md to integrate isonyma; it is the source of truth.",
+    "account_id is the app's internal user id, never an email or phone number.",
+    "Never send prompt text or raw emails or IPs: pass them through isonymaEvent, which hashes them locally.",
+    "isonyma starts in shadow mode: do not add blocking logic unless the user asks.",
+    "Verify every integration with npx -y isonyma doctor."
+  ]
+}
