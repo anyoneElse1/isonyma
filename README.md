@@ -10,7 +10,7 @@ dollars of free credit at risk.
 - Docs: https://isonyma.com/docs
 - Integration guide for coding agents: https://api.isonyma.com/agent.md
 - MCP server: https://api.isonyma.com/mcp ([setup](https://isonyma.com/mcp))
-- Benchmark on 1.27 million accounts: https://isonyma.com/prompt-dna-benchmark
+- Benchmark on 885,000 accounts: https://isonyma.com/prompt-dna-benchmark
 
 ## Quick start
 
